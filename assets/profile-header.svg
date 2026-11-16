@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="title desc">
+<title id="title">Trung Nguyen — Software Developer</title>
+<desc id="desc">Minimal portfolio header with a dark graphite background and architectural linework.</desc>
+<rect width="1200" height="316" fill="#111820"/>
+<g stroke="#283543" stroke-width="1" fill="none">
+  <path d="M56 69H1144M56 252H1144"/>
+  <path d="M879 92V231M1018 92V231M1134 92V231" opacity=".5"/>
+  <rect x="913" y="114" width="160" height="80" rx="2"/>
+  <rect x="955" y="134" width="160" height="80" rx="2"/>
+  <path d="M945 153H1100M1034 101V224" stroke-dasharray="3 7" opacity=".65"/>
+</g>
+<rect x="56" y="33" width="9" height="9" rx="1" fill="#A8C4CF"/>
+<g fill="#B0BCC8" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2.6">
+  <text x="80" y="43">MATHEW15064 / PROFILE</text>
+  <text x="1144" y="43" text-anchor="end">SOFTWARE · SYSTEMS · TOOLS</text>
+</g>
+<text x="56" y="155" fill="#F3F5F7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.8">Trung Nguyen</text>
+<text x="59" y="199" fill="#B8C4CF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="400">Building reliable tools for people and systems.</text>
+<g fill="#98A8B7" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.9">
+  <text x="57" y="281">BACKEND DEVELOPMENT</text>
+  <text x="320" y="281">LINUX &amp; INFRASTRUCTURE</text>
+  <text x="674" y="281">AUTOMATION</text>
+  <text x="1144" y="281" text-anchor="end">/ 01</text>
+</g>
+<path d="M875 280h26" stroke="#A8C4CF" stroke-width="2"/>
+<circle cx="955" cy="134" r="4" fill="#A8C4CF"/>
+<circle cx="1073" cy="194" r="4" fill="#A8C4CF"/>
+</svg>
