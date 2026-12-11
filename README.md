@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Truong Trung Nguyen — Backend-oriented Fullstack Developer" />
+  <img src="./assets/profile-header-monochrome.svg" width="100%" alt="Truong Trung Nguyen — Backend-oriented Fullstack Developer" />
 </p>
 
 <p align="center">
