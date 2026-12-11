@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://truongtrungnguyen.online/"><strong>Explore my portfolio ↗</strong></a>
+  <a href="https://truongtrungnguyen.online/"><strong>Explore my portfolio</strong></a>
 </p>
 
 ---
@@ -42,7 +42,7 @@ I value simplicity, ownership, adaptability, maintainable code, and continuous i
 
 Explore my professional experience, technical capabilities, and engineering journey.
 
-**[truongtrungnguyen.online ↗](https://truongtrungnguyen.online/)**
+**[truongtrungnguyen.online](https://truongtrungnguyen.online/)**
 
 ---
 

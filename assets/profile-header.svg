@@ -1,56 +1,94 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="title desc">
   <title id="title">Truong Trung Nguyen — Backend-oriented Fullstack Developer</title>
-  <desc id="desc">Dark graphite profile banner with a softly drifting constellation network.</desc>
+  <desc id="desc">Monochrome technology banner with drifting networks, luminous nodes and traveling signals.</desc>
   <style>
-    .mesh-a { animation: drift-a 14s ease-in-out infinite alternate; }
-    .mesh-b { animation: drift-b 19s ease-in-out infinite alternate; }
-    .mesh-c { animation: drift-c 23s ease-in-out infinite alternate; }
-    @keyframes drift-a { from { transform: translate(-12px, 6px); } to { transform: translate(12px, -10px); } }
-    @keyframes drift-b { from { transform: translate(13px, -7px); } to { transform: translate(-13px, 9px); } }
-    @keyframes drift-c { from { transform: translate(-5px, -7px); } to { transform: translate(11px, 9px); } }
+    .mesh-a { animation: drift-a 5.5s ease-in-out infinite alternate; }
+    .mesh-b { animation: drift-b 7.5s ease-in-out infinite alternate; }
+    .mesh-c { animation: drift-c 9s ease-in-out infinite alternate; }
+    .mesh-a path, .mesh-b path, .mesh-c path { animation: line-glow 3.4s ease-in-out infinite; }
+    .mesh-b path { animation-delay: -1.4s; }
+    .mesh-a circle, .mesh-b circle, .mesh-c circle {
+      animation: pulse 2.6s ease-in-out infinite;
+      transform-box: fill-box; transform-origin: center;
+    }
+    circle:nth-child(2n) { animation-delay: -.8s; }
+    circle:nth-child(3n) { animation-delay: -1.7s; }
+    .mesh-a path.signal, .mesh-b path.signal { stroke-dasharray: 9 91; animation: signal 2.8s linear infinite; }
+    .mesh-b path.signal-b { animation-duration: 3.6s; animation-delay: -1.4s; }
+    .mesh-a circle.spark, .mesh-b circle.spark { animation: spark 3.8s ease-in-out infinite; }
+    .mesh-b circle.spark-b { animation-delay: -1.9s; }
+    @keyframes drift-a {
+      from { transform: translate(-15px, 9px) rotate(-1deg); }
+      to { transform: translate(14px, -10px) rotate(1deg); }
+    }
+    @keyframes drift-b {
+      from { transform: translate(16px, -9px); }
+      to { transform: translate(-17px, 11px); }
+    }
+    @keyframes drift-c {
+      from { transform: translate(-8px, -6px); }
+      to { transform: translate(12px, 10px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: .58; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.35); }
+    }
+    @keyframes line-glow { 0%,100% { opacity: .48; } 50% { opacity: .95; } }
+    @keyframes signal { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes spark { 0%,100% { opacity: .10; } 44% { opacity: .85; } 70% { opacity: .28; } }
     @media (prefers-reduced-motion: reduce) {
-      .mesh-a, .mesh-b, .mesh-c { animation: none; }
+      * { animation: none !important; }
+      .signal, .spark { opacity: .25; }
     }
   </style>
   <defs>
     <linearGradient id="text-shade">
-      <stop offset="0" stop-color="#111820" stop-opacity=".92"/>
-      <stop offset=".55" stop-color="#111820" stop-opacity=".78"/>
-      <stop offset=".78" stop-color="#111820" stop-opacity=".15"/>
-      <stop offset="1" stop-color="#111820" stop-opacity="0"/>
+      <stop offset="0" stop-color="#090909" stop-opacity=".92"/>
+      <stop offset=".55" stop-color="#090909" stop-opacity=".78"/>
+      <stop offset=".78" stop-color="#090909" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#090909" stop-opacity="0"/>
     </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/>
+      <stop offset=".3" stop-color="#FFFFFF" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
     <clipPath id="frame"><rect width="1200" height="316"/></clipPath>
   </defs>
-  <rect width="1200" height="316" fill="#111820"/>
+  <rect width="1200" height="316" fill="#090909"/>
   <g clip-path="url(#frame)">
     <g class="mesh-a" opacity=".75">
-    <path d="M842 94L912 130M842 94L818 171M912 130L979 77M912 130L1036 142M912 130L909 211M912 130L818 171M979 77L1036 142M979 77L1135 87M1036 142L1135 87M1036 142L1181 174M1036 142L1094 222M1036 142L1001 238M1036 142L909 211M1135 87L1181 174M1181 174L1094 222M1094 222L1001 238M1001 238L909 211M909 211L818 171" fill="none" stroke="#7894AA" stroke-width="0.9"/>
-    <g fill="#A8C4CF"><circle cx="842" cy="94" r="2.6"/><circle cx="912" cy="130" r="1.5"/><circle cx="979" cy="77" r="1.5"/><circle cx="1036" cy="142" r="2.6"/><circle cx="1135" cy="87" r="1.5"/><circle cx="1181" cy="174" r="1.5"/><circle cx="1094" cy="222" r="2.6"/><circle cx="1001" cy="238" r="1.5"/><circle cx="909" cy="211" r="1.5"/><circle cx="818" cy="171" r="2.6"/></g>
+    <path d="M842 94L912 130M842 94L818 171M912 130L979 77M912 130L1036 142M912 130L909 211M912 130L818 171M979 77L1036 142M979 77L1135 87M1036 142L1135 87M1036 142L1181 174M1036 142L1094 222M1036 142L1001 238M1036 142L909 211M1135 87L1181 174M1181 174L1094 222M1094 222L1001 238M1001 238L909 211M909 211L818 171" fill="none" stroke="#A0A0A0" stroke-width="0.9"/>
+    <g fill="#F0F0F0"><circle cx="842" cy="94" r="2.6"/><circle cx="912" cy="130" r="1.5"/><circle cx="979" cy="77" r="1.5"/><circle cx="1036" cy="142" r="2.6"/><circle cx="1135" cy="87" r="1.5"/><circle cx="1181" cy="174" r="1.5"/><circle cx="1094" cy="222" r="2.6"/><circle cx="1001" cy="238" r="1.5"/><circle cx="909" cy="211" r="1.5"/><circle cx="818" cy="171" r="2.6"/></g>
+    <path class="signal" pathLength="100" d="M842 94L912 130L1036 142L1094 222L1001 238" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none" opacity=".9"/>
+    <circle class="spark" cx="1036" cy="142" r="17" fill="url(#halo)"/>
   </g>
   <g class="mesh-b" opacity=".5">
-    <path d="M739 112L800 62M739 112L862 158M739 112L748 225M800 62L862 158M800 62L936 87M862 158L936 87M862 158L966 187M862 158L858 260M862 158L748 225M936 87L966 187M966 187L858 260M966 187L1132 260M858 260L748 225M858 260L1132 260M1132 260L1210 234" fill="none" stroke="#7894AA" stroke-width="0.9"/>
-    <g fill="#A8C4CF"><circle cx="739" cy="112" r="2.6"/><circle cx="800" cy="62" r="1.5"/><circle cx="862" cy="158" r="1.5"/><circle cx="936" cy="87" r="2.6"/><circle cx="966" cy="187" r="1.5"/><circle cx="858" cy="260" r="1.5"/><circle cx="748" cy="225" r="2.6"/><circle cx="1132" cy="260" r="1.5"/><circle cx="1210" cy="234" r="1.5"/></g>
+    <path d="M739 112L800 62M739 112L862 158M739 112L748 225M800 62L862 158M800 62L936 87M862 158L936 87M862 158L966 187M862 158L858 260M862 158L748 225M936 87L966 187M966 187L858 260M966 187L1132 260M858 260L748 225M858 260L1132 260M1132 260L1210 234" fill="none" stroke="#A0A0A0" stroke-width="0.9"/>
+    <g fill="#F0F0F0"><circle cx="739" cy="112" r="2.6"/><circle cx="800" cy="62" r="1.5"/><circle cx="862" cy="158" r="1.5"/><circle cx="936" cy="87" r="2.6"/><circle cx="966" cy="187" r="1.5"/><circle cx="858" cy="260" r="1.5"/><circle cx="748" cy="225" r="2.6"/><circle cx="1132" cy="260" r="1.5"/><circle cx="1210" cy="234" r="1.5"/></g>
+    <path class="signal signal-b" pathLength="100" d="M800 62L936 87L966 187L1132 260" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" fill="none" opacity=".8"/>
+    <circle class="spark spark-b" cx="936" cy="87" r="13" fill="url(#halo)"/>
   </g>
   <g class="mesh-c" opacity=".25">
-    <path d="M8 89L95 123M8 89L-14 188M95 123L178 72M95 123L247 164M95 123L161 240M95 123L42 252M95 123L-14 188M178 72L247 164M247 164L161 240M161 240L42 252M42 252L-14 188" fill="none" stroke="#7894AA" stroke-width="0.9"/>
-    <g fill="#A8C4CF"><circle cx="8" cy="89" r="2.6"/><circle cx="95" cy="123" r="1.5"/><circle cx="178" cy="72" r="1.5"/><circle cx="247" cy="164" r="2.6"/><circle cx="161" cy="240" r="1.5"/><circle cx="42" cy="252" r="1.5"/><circle cx="-14" cy="188" r="2.6"/></g>
+    <path d="M8 89L95 123M8 89L-14 188M95 123L178 72M95 123L247 164M95 123L161 240M95 123L42 252M95 123L-14 188M178 72L247 164M247 164L161 240M161 240L42 252M42 252L-14 188" fill="none" stroke="#A0A0A0" stroke-width="0.9"/>
+    <g fill="#F0F0F0"><circle cx="8" cy="89" r="2.6"/><circle cx="95" cy="123" r="1.5"/><circle cx="178" cy="72" r="1.5"/><circle cx="247" cy="164" r="2.6"/><circle cx="161" cy="240" r="1.5"/><circle cx="42" cy="252" r="1.5"/><circle cx="-14" cy="188" r="2.6"/></g>
   </g>
   </g>
   <rect width="1200" height="316" fill="url(#text-shade)"/>
-  <path d="M56 69H1144M56 252H1144" stroke="#283543" fill="none"/>
-  <rect x="56" y="33" width="9" height="9" rx="1" fill="#A8C4CF"/>
-  <g fill="#B0BCC8" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2.2">
+  <path d="M56 69H1144M56 252H1144" stroke="#303030" fill="none"/>
+  <rect x="56" y="33" width="9" height="9" rx="1" fill="#F0F0F0"/>
+  <g fill="#BDBDBD" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2.2">
     <text x="80" y="43">MATHEW15064 / PROFILE</text>
     <text x="1144" y="43" text-anchor="end">SOFTWARE · SYSTEMS · TOOLS</text>
   </g>
-  <text x="56" y="155" fill="#F3F5F7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.8">Truong Trung Nguyen</text>
-  <text x="59" y="195" fill="#B8C4CF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22">Backend-oriented Fullstack Developer</text>
-  <text x="59" y="224" fill="#A8C4CF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16">Engineering, end to end.</text>
-  <g fill="#98A8B7" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.6">
+  <text x="56" y="155" fill="#FFFFFF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.8">Truong Trung Nguyen</text>
+  <text x="59" y="195" fill="#D0D0D0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22">Backend-oriented Fullstack Developer</text>
+  <text x="59" y="224" fill="#F0F0F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16">Engineering, end to end.</text>
+  <g fill="#A5A5A5" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.6">
     <text x="57" y="281">FULLSTACK ENGINEERING</text>
     <text x="320" y="281">SYSTEM DESIGN</text>
     <text x="545" y="281">DEVOPS &amp; AUTOMATION</text>
     <text x="1144" y="281" text-anchor="end">/ 01</text>
   </g>
-  <path d="M875 280h26" stroke="#A8C4CF" stroke-width="2"/>
+  <path d="M875 280h26" stroke="#F0F0F0" stroke-width="2"/>
 </svg>
