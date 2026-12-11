@@ -1,64 +1,51 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Trung Nguyen — building reliable tools for people and systems" />
+  <img src="./assets/profile-header.svg" width="100%" alt="Truong Trung Nguyen — Backend-oriented Fullstack Developer" />
 </p>
 
 <p align="center">
-  <strong>Software developer focused on backend systems, infrastructure, and practical tooling.</strong>
+  <strong>Backend-oriented Fullstack Developer</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mathew15064?tab=repositories">Explore my repositories</a>
+  Fullstack Engineering · System Design · DevOps &amp; Automation
+</p>
+
+<p align="center">
+  <a href="https://truongtrungnguyen.online/"><strong>Explore my portfolio ↗</strong></a>
 </p>
 
 ---
 
-### A little about me
+### About me
 
-I'm **Trung Nguyen**. I build web applications and developer tools that solve practical problems — from operating Linux servers to making documentation easier to find.
+I'm **Truong Trung Nguyen**, a software developer based in Vietnam with over three years of professional experience and a backend-oriented fullstack background.
 
-I'm especially interested in **backend architecture**, **self-hosted infrastructure**, and **automation**. I value straightforward interfaces, maintainable code, and thoughtful security boundaries.
+I turn ideas into working products. From a blank slate to a live application, I take ownership of the entire process, learn new technologies quickly, and find practical ways to make things work better.
 
-### Selected work
+My experience spans business applications, backend systems, database design, frontend development, infrastructure, deployment, and automation.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 &nbsp; <a href="https://github.com/mathew15064/mcp_worker">mcp_worker ↗</a></h3>
-      <p><strong>Developer infrastructure</strong></p>
-      <p>A self-hosted MCP execution system with authenticated outbound Go Workers, OAuth-based access, and controlled local operations.</p>
-      <p><code>Go</code> <code>Node.js</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 &nbsp; <a href="https://github.com/mathew15064/server-mgt">Server Manager ↗</a></h3>
-      <p><strong>Linux operations</strong></p>
-      <p>A web dashboard for monitoring system health and running administrative commands with access controls and execution history.</p>
-      <p><code>Node.js</code> <code>Express</code> <code>Linux</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 &nbsp; <a href="https://github.com/mathew15064/readDocOOIT">Doc Reader ↗</a></h3>
-      <p><strong>Developer productivity</strong></p>
-      <p>A local, cross-platform document explorer with indexing, search, bookmarks, and in-browser previews.</p>
-      <p><code>Node.js</code> <code>SQLite</code> <code>Playwright</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 &nbsp; <a href="https://github.com/mathew15064/nihon_flashCard">Japanese Flashcard ↗</a></h3>
-      <p><strong>Learning experience</strong></p>
-      <p>A Japanese learning app built around flashcards, quizzes, spaced repetition, and study progress.</p>
-      <p><code>Node.js</code> <code>SQLite</code> <code>Tailwind CSS</code></p>
-    </td>
-  </tr>
-</table>
+### How I work
 
-### Tools I work with
+I enjoy understanding problems beyond the code, designing practical solutions, and following them through to production.
 
-**Development** &nbsp; `JavaScript` · `Node.js` · `Go` · `PHP / Laravel` · `React`
+I value simplicity, ownership, adaptability, maintainable code, and continuous improvement.
 
-**Infrastructure** &nbsp; `Linux` · `Docker` · `Git` · `WebSockets`
+### Areas of expertise
 
-**Data & testing** &nbsp; `SQLite` · `Playwright`
+- Backend & Fullstack Engineering
+- System Design & API Development
+- Database Design & Integration
+- Infrastructure & Deployment
+- DevOps & Automation
+
+### Portfolio
+
+Explore my professional experience, technical capabilities, and engineering journey.
+
+**[truongtrungnguyen.online ↗](https://truongtrungnguyen.online/)**
 
 ---
 
-<sub>Interested in how software is built, deployed, operated, and improved.</sub>
+<p align="center">
+  <sub>Engineering, end to end. From ideas to working products.</sub>
+</p>
